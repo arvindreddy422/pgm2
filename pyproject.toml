@@ -1,0 +1,6 @@
+[project]
+name = "pgm"
+version = "0.1.0"
+description = "PG (Paying Guest) management - FastAPI application"
+readme = "README.md"
+requires-python = ">=3.12"

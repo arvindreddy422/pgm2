@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+python-dotenv
+jinja2
+aiofiles
+markdown-it-py
+pymongo
+python-multipart
+bcrypt
